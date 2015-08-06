@@ -32,3 +32,6 @@ public function __construct()
 	$this->userSettings = $this->getUserSettings();
 }
 ```
+
+# More
+[Widget Infrastructure](https://github.com/mechanicious/paperclip/wiki/Widget-Infrastructure)
