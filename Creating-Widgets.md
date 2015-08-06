@@ -9,7 +9,7 @@ Your widget logic files can be put anywhere inside the project, as far as they g
 ![default widgets](http://i.imgur.com/ebNKlyf.png) 
 
 # Logic Implementation
-Your widget must implement the `\PaperClip\Support\Contracts\Widget` contract. A typical widget constructor is shown below. Example widget source code: [News Localizator](http://mechanicious.github.io/paperclip/latest/source-class-PaperClip.NewsLocalizer.NewsLocalizer.html)
+Your widget must implement the `\PaperClip\Support\Contracts\Widget` contract. A typical widget constructor is shown below. Example widget: [News Localizer](https://github.com/mechanicious/paperclip-widget-news_localizer)
 ```php	
 public function __construct()
 {
