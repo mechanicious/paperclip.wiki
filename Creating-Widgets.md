@@ -8,7 +8,7 @@ Your widget logic files can be put anywhere inside the project, as far as they g
 
 ![default widgets](http://i.imgur.com/ebNKlyf.png) 
 
-# Implementation
+# Logic Implementation
 Your widget must implement the `\PaperClip\Support\Contracts\Widget` contract. A typical widget constructor is shown below. Example widget source code: [News Localizator](http://mechanicious.github.io/paperclip/latest/source-class-PaperClip.NewsLocalizer.NewsLocalizer.html)
 ```php	
 public function __construct()
@@ -32,6 +32,8 @@ public function __construct()
 	$this->userSettings = $this->getUserSettings();
 }
 ```
+# IoC Widget Binding
+Register your widget with the IoC Container by creating a `ServiceProvider` and utilize the `Facade` pattern, see [Creating Facades](http://laravel.com/docs/4.2/facades#creating-facades)
 
 # More
 [Widget Infrastructure](https://github.com/mechanicious/paperclip/wiki/Widget-Infrastructure)
