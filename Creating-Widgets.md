@@ -1,14 +1,14 @@
-A widget composes of 3 parts: `localization files`, `logic`,  `view`.
+A widget composes of 3 parts: `localization files`, `functionality`,  `view`.
 
 # Localization files
 The localization files should follow the traditional "array" conventions, and should be put in the directory `/lang/widgets/{your_widget_name}`. To access your language lines use the `Lang` IoC binding, see [Translator API](http://laravel.com/api/4.2/Illuminate/Translation/Translator.html)
 
-# Logic files
+# Functionality files
 Your widget logic files can be put anywhere inside the project, as far as they get loaded into the project, see [Paperclip Autoloading](https://github.com/mechanicious/paperclip/wiki/Autoloading#auto-loading). An example of a directory structure containing widgets.
 
 ![default widgets](http://i.imgur.com/ebNKlyf.png) 
 
-# Logic Implementation
+# Functionality
 Your widget must implement the `\PaperClip\Support\Contracts\Widget` contract. A typical widget constructor is shown below. Example widget: [News Localizer](https://github.com/mechanicious/paperclip-widget-news_localizer)
 ```php	
 public function __construct()
